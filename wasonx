@@ -1,0 +1,16 @@
+22: SSH for watsonx userid - ssh -p 49946 watsonx@useast.services.cloud.techzone.ibm.com
+4444: Portainer console - http://useast.services.cloud.techzone.ibm.com:31080
+5432: Postgres Port - Server: useast.services.cloud.techzone.ibm.com Port: 41023
+8380: Thrift URL - thrift://useast.services.cloud.techzone.ibm.com:28558
+8443: Presto console - https://useast.services.cloud.techzone.ibm.com:49018
+8443: Presto Port - Server: useast.services.cloud.techzone.ibm.com Port: 49018
+8501: Diagnostic Console - http://useast.services.cloud.techzone.ibm.com:42832
+8888: Jupyter Notebook - Server: http://useast.services.cloud.techzone.ibm.com:37171/notebooks/Table_of_Contents.ipynb
+9000: Minio Endpoint - Server: useast.services.cloud.techzone.ibm.com Port: 46730
+9001: Minio console - http://useast.services.cloud.techzone.ibm.com:21461
+9091: Milvus REST - Server: useast.services.cloud.techzone.ibm.com Port: 48517
+9443: Watsonx UI - https://useast.services.cloud.techzone.ibm.com:44156
+19530: Milvus Port - Server: useast.services.cloud.techzone.ibm.com Port: 48534
+50000: Db2 Port - Server: useast.services.cloud.techzone.ibm.com Port: 26801
+10000: Open Port 1 - Server: useast.services.cloud.techzone.ibm.com Port: 38512
+10001: Open Port 2 - Server: useast.services.cloud.techzone.ibm.com Port: 42846
